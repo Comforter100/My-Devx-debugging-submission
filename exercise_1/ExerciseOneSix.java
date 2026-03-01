@@ -9,7 +9,7 @@
 
 public class ExerciseOneSix {
   public static String classify(int number) {
-    if (number % 2 == 1) {
+    if (number % 2 == 0) {
       return "Even";
     } else {
       return "Odd";

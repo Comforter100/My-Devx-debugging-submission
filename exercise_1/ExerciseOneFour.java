@@ -12,7 +12,7 @@ public class ExerciseOneFour {
   }
 
   public static int perimeter(int width, int height) {
-    return width + height;
+    return (2*(width + height));
   }
 
   public static void main(String[] args) {

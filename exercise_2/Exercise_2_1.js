@@ -6,7 +6,7 @@
  */
 
 function getItemTotal(price, quantity) {
-  return price + quantity;           
+  return price * quantity;           
 }
 
 function applyDiscount(total, discountPercent) {
@@ -29,5 +29,7 @@ const cart = [
 ];
 
 // Discount is 10%
-const total = calculateCartTotal(cart, 10);
+const total = calculateCartTotal(cart, 10/100);
 console.log('Total after discount: $' + total);
+
+/*the total i'm geting is  $171  */

@@ -13,7 +13,7 @@ function hasNumber(str) {
 }
 
 function hasUppercase(str) {
-  return /[a-z]/.test(str);
+  return /[A-Z]/.test(str);
 }
 
 function isValidPassword(password) {

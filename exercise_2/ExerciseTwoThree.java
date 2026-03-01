@@ -14,13 +14,13 @@ public class ExerciseTwoThree {
     }
 
     public static boolean hasUppercase(String str) {
-        return str.matches(".*[a-z].*");
+        return str.matches(".*[A-Z].*");
     }
 
     public static boolean isValidPassword(String password) {
         boolean longEnough = password.length() > 8;
         boolean hasNum     = hasNumber(password);
-        boolean hasUpper   = hasUppercase(password)
+        boolean hasUpper   = hasUppercase(password);
         return longEnough && hasNum && hasUpper;
     }
 

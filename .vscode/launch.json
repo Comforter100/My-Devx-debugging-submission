@@ -1,0 +1,94 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ExerciseTwoFive",
+            "request": "launch",
+            "mainClass": "ExerciseTwoFive",
+            "projectName": "devx_debugging_session_exercise_cc938b54"
+        },
+        {
+            "type": "java",
+            "name": "ExerciseTwoFour",
+            "request": "launch",
+            "mainClass": "ExerciseTwoFour",
+            "projectName": "devx_debugging_session_exercise_cc938b54"
+        },
+        {
+            "type": "java",
+            "name": "ExerciseTwoThree",
+            "request": "launch",
+            "mainClass": "ExerciseTwoThree",
+            "projectName": "devx_debugging_session_exercise_cc938b54"
+        },
+        {
+            "type": "java",
+            "name": "ExerciseTwoTwo",
+            "request": "launch",
+            "mainClass": "ExerciseTwoTwo",
+            "projectName": "devx_debugging_session_exercise_cc938b54"
+        },
+        {
+            "type": "java",
+            "name": "ExerciseTwoOne",
+            "request": "launch",
+            "mainClass": "ExerciseTwoOne",
+            "projectName": "devx_debugging_session_exercise_cc938b54"
+        },
+        {
+            "type": "java",
+            "name": "ExerciseOneOne",
+            "request": "launch",
+            "mainClass": "ExerciseOneOne",
+            "projectName": "devx_debugging_session_exercise_cc938b54"
+        },
+        {
+            "type": "java",
+            "name": "ExerciseOneSix",
+            "request": "launch",
+            "mainClass": "ExerciseOneSix",
+            "projectName": "devx_debugging_session_exercise_cc938b54"
+        },
+        {
+            "type": "java",
+            "name": "ExerciseOneFive",
+            "request": "launch",
+            "mainClass": "ExerciseOneFive",
+            "projectName": "devx_debugging_session_exercise_cc938b54"
+        },
+        {
+            "type": "java",
+            "name": "ExerciseOneFour",
+            "request": "launch",
+            "mainClass": "ExerciseOneFour",
+            "projectName": "devx_debugging_session_exercise_cc938b54"
+        },
+        {
+            "type": "java",
+            "name": "ExerciseOneThree",
+            "request": "launch",
+            "mainClass": "ExerciseOneThree",
+            "projectName": "devx_debugging_session_exercise_cc938b54"
+        },
+        {
+            "type": "java",
+            "name": "ExerciseOneTwo",
+            "request": "launch",
+            "mainClass": "ExerciseOneTwo",
+            "projectName": "devx_debugging_session_exercise_cc938b54"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Launch Program",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}\\..\\..\\Users\\maina\\OneDrive\\Desktop\\JAVASCRIPT\\app.js"
+        }
+    ]
+}

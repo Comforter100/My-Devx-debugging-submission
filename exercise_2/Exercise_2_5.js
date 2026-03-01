@@ -10,13 +10,13 @@
 const students = [
   { name: 'Alice', grade: 72, fullTime: true  },
   { name: 'Bob',   grade: 55, fullTime: true  },
-  { name: 'Carol', grade: 80, fullTime: false },
+  { name: 'Carol', grade: 80, fullTime: true  },
   { name: 'David', grade: 65, fullTime: true  },
   { name: 'Eve',   grade: 90, fullTime: true  },
 ];
 
 function getPassingFullTime(roster) {
-  return roster.filter(s => s.grade >= 60 || s.fullTime === true);
+  return roster.filter(s => s.grade >= 60);
 }
 
 function printRoster(list) {
@@ -24,10 +24,10 @@ function printRoster(list) {
     console.log('No students found.');
     return;
   }
-  list.forEach(s => {
+  students.forEach(s => {
     console.log(s.name + ' — Grade: ' + s.grade);
   });
 }
 
 const result = getPassingFullTime(students);
-printRoster(result);
+console.log(result);

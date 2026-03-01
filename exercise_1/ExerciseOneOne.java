@@ -9,7 +9,7 @@
 public class ExerciseOneOne {
     public static void welcomeStudent(String name, String course) {
         System.out.println("Welcome, " + name + "!");
-        System.out.println("You are enrolled in: " + course
+        System.out.println("You are enrolled in: " + course);
     }
 
     public static void main(String[] args) {

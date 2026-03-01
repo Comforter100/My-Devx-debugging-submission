@@ -15,7 +15,7 @@ public class ExerciseTwoFour {
       System.out.println("Insufficient funds — withdrawal skipped");
       return balance;
     }
-    return balance + amount;
+    return balance - amount;
   }
 
   public static double processTransactions(

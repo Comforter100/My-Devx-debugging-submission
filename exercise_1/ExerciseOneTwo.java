@@ -7,11 +7,11 @@
 
 public class ExerciseOneTwo {
   public static double celsiusToFahrenheit(double celsius) {
-    return celsius * 9 / 5 + 32
+    return (celsius * 9.0 / 5 + 32);
   }
 
   public static void main(String[] args) {
-    double result = celsiusToFahrenheit(100)
+    double result = celsiusToFahrenheit(100);
     System.out.println(result + " F");
   }
 }

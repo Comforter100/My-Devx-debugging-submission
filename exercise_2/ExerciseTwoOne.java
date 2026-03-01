@@ -20,7 +20,7 @@ class Item {
 
 public class ExerciseTwoOne {
     public static double getItemTotal(double price, int quantity) {
-        return price + quantity;
+        return price * quantity;
     }
 
     public static double applyDiscount(double total, double discountPercent) {
@@ -43,7 +43,7 @@ public class ExerciseTwoOne {
         cart.add(new Item(20, 3));
 
         // Discount is 10%
-        double total = calculateCartTotal(cart, 10);
+        double total = calculateCartTotal(cart, 10.0 / 100);
         System.out.println("Total after discount: $" + total);
     }
 }

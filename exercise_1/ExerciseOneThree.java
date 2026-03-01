@@ -9,7 +9,7 @@
 
 public class ExerciseOneThree {
     public static void checkGrade(int score) {
-        if (score > 50) {
+        if (score >= 50) {
             System.out.println("Pass");
         } else {
             System.out.println("Fail");

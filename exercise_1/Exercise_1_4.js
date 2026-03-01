@@ -11,7 +11,7 @@ function area(width, height) {
 }
 
 function perimeter(width, height) {
-  return width + height;
+  return 2 * (width + height);
 }
 
 console.log("Area:      " + area(4, 6));
